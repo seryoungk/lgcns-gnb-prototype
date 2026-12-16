@@ -1,0 +1,326 @@
+{
+  "lang": "en",
+  "ui": {
+    "home": "LG CNS home",
+    "nav": "Main menu",
+    "closePanel": "Close menu",
+    "openDrawer": "Open full menu",
+    "closeDrawer": "Close full menu",
+    "search": "Search"
+  },
+  "language": {
+    "label": "한국어",
+    "ariaLabel": "Change language: 한국어",
+    "href": "?lang=ko"
+  },
+  "top": [
+    {
+      "id": "service",
+      "label": "Services",
+      "type": "mega",
+      "panel": "service"
+    },
+    {
+      "id": "industry",
+      "label": "Industries",
+      "type": "mega",
+      "panel": "industry"
+    },
+    {
+      "id": "case",
+      "label": "Customer Stories",
+      "type": "link",
+      "href": "#"
+    },
+    {
+      "id": "insight",
+      "label": "Insights",
+      "type": "link",
+      "href": "#"
+    },
+    {
+      "id": "event",
+      "label": "Events",
+      "type": "link",
+      "href": "#"
+    }
+  ],
+  "utility": [
+    {
+      "label": "Company",
+      "href": "#"
+    },
+    {
+      "label": "Newsroom",
+      "href": "#"
+    },
+    {
+      "label": "Careers",
+      "href": "#"
+    }
+  ],
+  "cta": {
+    "label": "Contact Us",
+    "href": "#"
+  },
+  "panels": {
+    "service": {
+      "label": "Services menu",
+      "guide": "Search in familiar terms and connect to our official services.",
+      "switch": {
+        "label": "Browse by industry",
+        "to": "industry",
+        "dir": "next"
+      },
+      "categories": [
+        {
+          "title": "AI Adoption & Utilization",
+          "items": [
+            {
+              "label": "AX Consulting",
+              "href": "#"
+            },
+            {
+              "label": "Agentic AI",
+              "href": "#"
+            },
+            {
+              "label": "AI Native Development",
+              "href": "#"
+            },
+            {
+              "label": "AI Contact Center",
+              "href": "#"
+            },
+            {
+              "label": "Virtual Transformation",
+              "href": "#"
+            }
+          ]
+        },
+        {
+          "title": "Robotics & On-site Automation",
+          "items": [
+            {
+              "label": "Robot Transformation (RX)",
+              "href": "#"
+            }
+          ]
+        },
+        {
+          "title": "Cloud & IT Operations",
+          "items": [
+            {
+              "label": "Cloud",
+              "href": "#"
+            },
+            {
+              "label": "Infrastructure",
+              "href": "#"
+            },
+            {
+              "label": "Data Center",
+              "href": "#"
+            },
+            {
+              "label": "Security",
+              "href": "#"
+            }
+          ]
+        },
+        {
+          "title": "Data Integration & Analytics",
+          "items": [
+            {
+              "label": "Data Platform",
+              "href": "#"
+            }
+          ]
+        },
+        {
+          "title": "Business Management & Enterprise Systems",
+          "items": [
+            {
+              "label": "AWP / Digital Employee Experience",
+              "href": "#"
+            },
+            {
+              "label": "Sales & Customer Service Management",
+              "href": "#"
+            },
+            {
+              "label": "Business Management",
+              "href": "#"
+            },
+            {
+              "label": "Supply Chain Management",
+              "href": "#"
+            },
+            {
+              "label": "ESG",
+              "href": "#"
+            },
+            {
+              "label": "ERP",
+              "href": "#"
+            },
+            {
+              "label": "SINGLEX",
+              "href": "#"
+            },
+            {
+              "label": "Enterprise SW",
+              "href": "#"
+            }
+          ]
+        },
+        {
+          "title": "Customer Experience Improvement",
+          "items": [
+            {
+              "label": "Design",
+              "href": "#"
+            },
+            {
+              "label": "Customer Data",
+              "href": "#"
+            }
+          ]
+        },
+        {
+          "title": "Manufacturing & Production Management",
+          "items": [
+            {
+              "label": "Smart Factory Consulting",
+              "href": "#"
+            },
+            {
+              "label": "Manufacturing Execution Management",
+              "href": "#"
+            },
+            {
+              "label": "Process Management",
+              "href": "#"
+            },
+            {
+              "label": "Production Logistics Management",
+              "href": "#"
+            },
+            {
+              "label": "Product Development Management",
+              "href": "#"
+            }
+          ]
+        },
+        {
+          "title": "Logistics Automation",
+          "items": [
+            {
+              "label": "Retail Logistics",
+              "href": "#"
+            }
+          ]
+        },
+        {
+          "title": "City & Transportation Services",
+          "items": [
+            {
+              "label": "Smart Space",
+              "href": "#"
+            },
+            {
+              "label": "Smart Transportation",
+              "href": "#"
+            }
+          ]
+        },
+        {
+          "title": "Business & IT Consulting",
+          "items": [
+            {
+              "label": "Biz/IT Consulting",
+              "href": "#"
+            }
+          ]
+        }
+      ]
+    },
+    "industry": {
+      "label": "Industries menu",
+      "guide": "See the services your industry needs at a glance.",
+      "switch": {
+        "label": "Browse by service",
+        "to": "service",
+        "dir": "prev"
+      },
+      "cards": [
+        {
+          "title": "Finance",
+          "href": "#",
+          "tags": [
+            "All-in-one card solution",
+            "Digital banking adoption",
+            "Personalized insurance services",
+            "Insurance system modernization",
+            "Security token platform"
+          ]
+        },
+        {
+          "title": "Education",
+          "href": "#",
+          "tags": [
+            "EdTech service adoption",
+            "AI digital textbooks",
+            "Personalized learning content recommendations",
+            "A⁺CE platform",
+            "AI conversation training"
+          ]
+        },
+        {
+          "title": "Public Services",
+          "href": "#",
+          "tags": [
+            "Mobile ID service adoption",
+            "Decentralized identity use cases",
+            "Digital wallet services",
+            "Identity verification and credentials",
+            "Mobile ID forgery prevention"
+          ]
+        },
+        {
+          "title": "Oil, Gas & Petrochemical",
+          "href": "#",
+          "tags": [
+            "Oil and petrochemical AX strategy",
+            "Manufacturing process digitalization",
+            "Plant operation optimization",
+            "Industry-specific AI service creation, utilization",
+            "ESG management"
+          ]
+        },
+        {
+          "title": "Pharmaceutical & Biotech",
+          "href": "#",
+          "tags": [
+            "Pharma and biotech AX strategy",
+            "Pharma and biotech R&D innovation",
+            "Manufacturing process digitalization",
+            "Logistics automation optimization",
+            "AI-based safety, environment and regulatory compliance"
+          ]
+        },
+        {
+          "title": "Battery",
+          "href": "#",
+          "tags": [
+            "R&D experiment automation",
+            "Production process optimization",
+            "Recycling process innovation",
+            "AI-based safety, environment and regulatory compliance",
+            "Industry-specific AI service creation, utilization"
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,67 @@
+/* LG CNS 디자인 토큰 (운영 clientlib-site 변수명 그대로, unitless)
+   사용법: calc(var(--token) / 16 * 1rem) */
+:root {
+  /* Color */
+  --colorCM-mode1-primary-primary-enabled: #9b002e;
+  --colorCM-mode1-primary-primary-pressed: #610024;
+  --colorCM-mode1-text-text-default: #121212;
+  --colorCM-mode1-text-text-secondary: #565656;
+  --colorCM-mode1-text-text-tertiary: #8e8e8e;
+  --colorCM-mode1-stroke-stroke-default2: #f0f1f3;
+  --colorCM-mode1-stroke-stroke-default3: #d1d1d1;
+  --colorCM-mode1-stroke-stroke-default10: #121212;
+  --colorCM-mode1-fill-fill-default2: #f7f8f9;
+  --colorCM-mode1-fill-fill-default3: #f0f1f3;
+  --colorCM-mode1-background-background-default0: #fff;
+  --colorGL-all-black20: #00000033;
+
+  /* Header */
+  --header-bg: var(--colorCM-mode1-background-background-default0);
+  --header-border-color: var(--colorCM-mode1-stroke-stroke-default2);
+  --header-font-color: var(--colorCM-mode1-text-text-default);
+  --header-util-border-color: var(--colorCM-mode1-stroke-stroke-default10);
+
+  /* Typography - PC */
+  --typo-pc-letter-spacing-default: -0.3;
+  --typo-pc-letter-spacing-small: -0.2;
+  --typo-pc-size-head-sm-mode: 24;
+  --typo-pc-line-height-head-sm-mode: 34;
+  --typo-pc-size-body-sm: 18;
+  --typo-pc-line-height-body-sm: 26;
+  --typo-pc-size-caption-lg: 20;
+  --typo-pc-line-height-caption-lg: 34;
+  --typo-pc-size-caption-md: 18;
+  --typo-pc-line-height-caption-md: 26;
+  --typo-pc-size-caption-sm: 16;
+  --typo-pc-line-height-caption-sm: 26;
+  --typo-pc-size-caption-xs: 14;
+  --typo-pc-line-height-caption-xs: 20;
+
+  /* Typography - Mobile */
+  --typo-mo-letter-spacing-default: -0.3;
+  --typo-mo-letter-spacing-small: -0.2;
+  --typo-mo-size-head-sm-mode: 20;
+  --typo-mo-line-height-head-sm-mode: 30;
+  --typo-mo-size-body-sm: 16;
+  --typo-mo-line-height-body-sm: 24;
+  --typo-mo-size-caption-md: 16;
+  --typo-mo-line-height-caption-md: 26;
+  --typo-mo-size-caption-sm: 14;
+  --typo-mo-line-height-caption-sm: 24;
+  --typo-mo-size-caption-xs: 12;
+  --typo-mo-line-height-caption-xs: 20;
+
+  /* Spacing */
+  --spacing-pc-spacing02: 16;
+  --spacing-pc-spacing03: 24;
+  --spacing-pc-spacing04: 32;
+  --spacing-pc-spacing05: 40;
+  --spacing-pc-spacing06: 48;
+  --spacing-pc-spacing07: 64;
+  --spacing-mo-spacing04: 24;
+  --spacing-mo-spacing06: 32;
+
+  /* Radius */
+  --radius-mode1-s: 16;
+  --radius-mode1-circular: 999;
+}

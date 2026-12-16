@@ -1,0 +1,326 @@
+{
+  "lang": "ko",
+  "ui": {
+    "home": "LG CNS 홈",
+    "nav": "주 메뉴",
+    "closePanel": "메뉴 닫기",
+    "openDrawer": "전체 메뉴 열기",
+    "closeDrawer": "전체 메뉴 닫기",
+    "search": "검색"
+  },
+  "language": {
+    "label": "English",
+    "ariaLabel": "언어 변경: English",
+    "href": "?lang=en"
+  },
+  "top": [
+    {
+      "id": "service",
+      "label": "서비스",
+      "type": "mega",
+      "panel": "service"
+    },
+    {
+      "id": "industry",
+      "label": "산업",
+      "type": "mega",
+      "panel": "industry"
+    },
+    {
+      "id": "case",
+      "label": "고객사례",
+      "type": "link",
+      "href": "/kr/moa/customer-story"
+    },
+    {
+      "id": "insight",
+      "label": "인사이트",
+      "type": "link",
+      "href": "/kr/moa/insight"
+    },
+    {
+      "id": "event",
+      "label": "이벤트",
+      "type": "link",
+      "href": "/kr/moa/event"
+    }
+  ],
+  "utility": [
+    {
+      "label": "기업정보",
+      "href": "/kr/company/about/lgcns"
+    },
+    {
+      "label": "뉴스룸",
+      "href": "#"
+    },
+    {
+      "label": "인재채용",
+      "href": "#"
+    }
+  ],
+  "cta": {
+    "label": "도입문의",
+    "href": "#"
+  },
+  "panels": {
+    "service": {
+      "label": "서비스 메뉴",
+      "guide": "고객이 익숙한 표현으로 찾고, 공식 서비스로 연결합니다.",
+      "switch": {
+        "label": "산업별 찾기",
+        "to": "industry",
+        "dir": "next"
+      },
+      "categories": [
+        {
+          "title": "AI 도입·활용",
+          "items": [
+            {
+              "label": "AX 컨설팅",
+              "href": "/kr/service/ai/ax-consulting"
+            },
+            {
+              "label": "Agentic AI",
+              "href": "/kr/service/ai/agentic-ai"
+            },
+            {
+              "label": "AI Native Development",
+              "href": "/kr/service/ai/AI-Native-Development"
+            },
+            {
+              "label": "AICC",
+              "href": "/kr/service/ai/ai-contact-center"
+            },
+            {
+              "label": "Virtual Transformation",
+              "href": "/kr/service/ai/virtual-factory"
+            }
+          ]
+        },
+        {
+          "title": "로봇·현장 자동화",
+          "items": [
+            {
+              "label": "RX",
+              "href": "/kr/service/rx/rx"
+            }
+          ]
+        },
+        {
+          "title": "클라우드·IT 운영",
+          "items": [
+            {
+              "label": "Cloud",
+              "href": "/kr/service/modern-it-infra-on-cloud/cloud"
+            },
+            {
+              "label": "인프라",
+              "href": "/kr/service/modern-it-infra-on-cloud/infrastructure"
+            },
+            {
+              "label": "데이터센터",
+              "href": "/kr/service/modern-it-infra-on-cloud/data-center"
+            },
+            {
+              "label": "보안",
+              "href": "/kr/service/modern-it-infra-on-cloud/security"
+            }
+          ]
+        },
+        {
+          "title": "데이터 통합·분석",
+          "items": [
+            {
+              "label": "데이터 플랫폼",
+              "href": "/kr/service/biz-data/big-data-platform"
+            }
+          ]
+        },
+        {
+          "title": "경영·업무 시스템",
+          "items": [
+            {
+              "label": "AWP/디지털 EX",
+              "href": "/kr/service/biz-process-intelligence/digital-ax"
+            },
+            {
+              "label": "영업/고객서비스 관리",
+              "href": "/kr/service/biz-process-intelligence/sales-customer-service-management"
+            },
+            {
+              "label": "경영관리",
+              "href": "/kr/service/biz-process-intelligence/business-management"
+            },
+            {
+              "label": "SCM",
+              "href": "/kr/service/biz-process-intelligence/scm"
+            },
+            {
+              "label": "ESG",
+              "href": "/kr/service/biz-process-intelligence/esg"
+            },
+            {
+              "label": "ERP",
+              "href": "/kr/service/enterprise-solution/erp"
+            },
+            {
+              "label": "SINGLEX",
+              "href": "/kr/service/enterprise-solution/singlex"
+            },
+            {
+              "label": "Enterprise SW",
+              "href": "/kr/service/enterprise-solution/enterprise-sw"
+            }
+          ]
+        },
+        {
+          "title": "고객경험 개선",
+          "items": [
+            {
+              "label": "Design",
+              "href": "/kr/service/customer-experience/design"
+            },
+            {
+              "label": "Customer Data",
+              "href": "/kr/service/customer-experience/customer-data"
+            }
+          ]
+        },
+        {
+          "title": "제조·생산 관리",
+          "items": [
+            {
+              "label": "스마트팩토리 컨설팅",
+              "href": "/kr/service/smart-factory/smartfactory-consulting"
+            },
+            {
+              "label": "생산실행관리",
+              "href": "/kr/service/smart-factory/manufacturing-execution-management"
+            },
+            {
+              "label": "공정관리",
+              "href": "/kr/service/smart-factory/process-management"
+            },
+            {
+              "label": "생산물류관리",
+              "href": "/kr/service/smart-factory/production-logistics-management"
+            },
+            {
+              "label": "제품개발관리",
+              "href": "/kr/service/smart-factory/product-development-management"
+            }
+          ]
+        },
+        {
+          "title": "물류 자동화",
+          "items": [
+            {
+              "label": "유통물류",
+              "href": "/kr/service/smartlogistics/retail-logistics"
+            }
+          ]
+        },
+        {
+          "title": "도시·교통 서비스",
+          "items": [
+            {
+              "label": "스마트 스페이스",
+              "href": "/kr/service/smartcity/smart-space"
+            },
+            {
+              "label": "스마트 교통",
+              "href": "/kr/service/smartcity/smart-transportation"
+            }
+          ]
+        },
+        {
+          "title": "비즈니스·IT 컨설팅",
+          "items": [
+            {
+              "label": "Biz/IT Consulting",
+              "href": "/kr/service/consulting/biz-it-consulting"
+            }
+          ]
+        }
+      ]
+    },
+    "industry": {
+      "label": "산업 메뉴",
+      "guide": "산업별로 필요한 서비스를 한 번에 확인하세요.",
+      "switch": {
+        "label": "서비스별 찾기",
+        "to": "service",
+        "dir": "prev"
+      },
+      "cards": [
+        {
+          "title": "금융",
+          "href": "/kr/service/industry-specialization/finance",
+          "tags": [
+            "카드 올인원 솔루션",
+            "디지털 뱅킹 도입",
+            "고객 맞춤형 보험 서비스",
+            "보험 시스템 고도화",
+            "토큰증권 플랫폼"
+          ]
+        },
+        {
+          "title": "교육",
+          "href": "/kr/service/industry-specialization/education",
+          "tags": [
+            "에듀테크 서비스 도입",
+            "AI 디지털 교과서",
+            "맞춤형 학습 콘텐츠 추천",
+            "A⁺CE 플랫폼",
+            "AI 대화 훈련"
+          ]
+        },
+        {
+          "title": "공공",
+          "href": "/kr/service/industry-specialization/public-services",
+          "tags": [
+            "모바일 신분증 서비스 도입",
+            "분산신원확인 적용 사례",
+            "전자지갑 서비스",
+            "신원 인증 증명 서비스",
+            "모바일 신분증 위변조 방지"
+          ]
+        },
+        {
+          "title": "정유/화학",
+          "href": "/kr/service/industry-specialization/oil-gas-petrochemical",
+          "tags": [
+            "정유/화학 AX 전략",
+            "제조 공정 디지털화",
+            "공장 운영 최적화",
+            "산업 특화 AI 서비스 생성, 활용",
+            "ESG 경영"
+          ]
+        },
+        {
+          "title": "제약/바이오",
+          "href": "/kr/service/industry-specialization/pharmaceutical-biotech",
+          "tags": [
+            "제약/바이오 AX 전략",
+            "제약/바이오 R&D 혁신",
+            "제조 공정 디지털화",
+            "물류 자동화 최적화",
+            "AI 안전 환경, 규제 대응"
+          ]
+        },
+        {
+          "title": "배터리",
+          "href": "/kr/service/industry-specialization/energy-battery",
+          "tags": [
+            "연구개발 실험 자동화",
+            "생산 공정 최적화",
+            "재활용 공정 혁신",
+            "AI 안전 환경, 규제 대응",
+            "산업 특화 AI 서비스 생성, 활용"
+          ]
+        }
+      ]
+    }
+  }
+}
